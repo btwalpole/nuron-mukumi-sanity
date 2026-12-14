@@ -6,5 +6,6 @@ import { homePageType } from './homePageType'
 import { albumType } from './albumType'
 import { linkType } from './linkType'
 import {biographyType} from './biographyType'
+import {discographyPageType} from './discographyPageType'
 
-export const schemaTypes = [postType, concertType, articleType, quoteType, homePageType, albumType, linkType, biographyType]
+export const schemaTypes = [postType, concertType, articleType, quoteType, homePageType, albumType, linkType, biographyType, discographyPageType]

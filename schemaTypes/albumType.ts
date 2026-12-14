@@ -26,12 +26,6 @@ export const albumType = defineType({
       validation: (rule) => rule.required(),
     }),
     defineField({
-      name: 'isNewRelease',
-      title: 'New Release',
-      type: 'boolean',
-      initialValue: false,
-    }),
-    defineField({
       name: 'description',
       type: 'text',
       validation: (rule) => rule.required(),
