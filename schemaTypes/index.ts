@@ -7,5 +7,6 @@ import { albumType } from './albumType'
 import { linkType } from './linkType'
 import {biographyType} from './biographyType'
 import {discographyPageType} from './discographyPageType'
+import {mediaPageType} from './mediaPageType'
 
-export const schemaTypes = [postType, concertType, articleType, quoteType, homePageType, albumType, linkType, biographyType, discographyPageType]
+export const schemaTypes = [postType, concertType, articleType, quoteType, homePageType, albumType, linkType, biographyType, discographyPageType, mediaPageType]
