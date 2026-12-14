@@ -11,9 +11,25 @@ export const albumType = defineType({
       validation: (rule) => rule.required(),
     }),
     defineField({
+      name: 'subtitle',
+      type: 'string',
+    }),
+    defineField({
       name: 'date',
       type: 'date',
       validation: (rule) => rule.required(),
+    }),
+    defineField({
+      name: 'label',
+      title: 'Record Label',
+      type: 'string',
+      validation: (rule) => rule.required(),
+    }),
+    defineField({
+      name: 'isNewRelease',
+      title: 'New Release',
+      type: 'boolean',
+      initialValue: false,
     }),
     defineField({
       name: 'description',
@@ -36,27 +52,10 @@ export const albumType = defineType({
       validation: (rule) => rule.required(),
     }),
     defineField({
-  name: 'supportingInfo',
-  title: 'Supporting Information',
-  type: 'object',
-  fields: [
-    defineField({
-      name: 'subheader',
-      title: 'Subheader',
-      type: 'string',
-    }),
-    defineField({
-      name: 'links',
-      title: 'Links',
+      name: 'awardNominations',
+      title: 'Award Nominations',
       type: 'array',
-      of: [
-        {
-          type: 'link',
-        },
-      ],
+      of: [{type: 'link'}],
     }),
-  ],
-})
-    
   ],
 })
